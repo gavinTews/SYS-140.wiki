@@ -1,0 +1,1 @@
+The Linux installation for the VM was similar to Windows with a few different steps. I did not have any issues when following the directions on the document to get it setup. I have setup a similar distro of Linux before that was very similar.
