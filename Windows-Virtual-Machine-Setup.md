@@ -1,5 +1,6 @@
 *VM stands for virtual machine
 
+*Virtual Machines are pretty much computers run inside of computers to gain access to some feature later needed that are blocked on domain computers
 
 
 -Many different VMs can be found under the X Drive and can be found within this file directory X:\VMs\OLD\FALL2020
