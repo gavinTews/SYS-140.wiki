@@ -1,0 +1,6 @@
+**Overview:**The lab taught us how the CPU interacted with the computer when using different programs. Processor speed, threads, and utilization were what were mainly measured. Processor Speed is how fast the CPU is able to make calculations. Threads help to spread out the processor load to multiple sections instead of just one. Utilization is how much of the CPU is being used. Below is a picture of the website that was used in this lab.
+
+![image](https://user-images.githubusercontent.com/122932058/217909697-2a4c86b1-8c2b-4093-aec1-be368b21e906.png)
+
+
+**Reflection:**I was invested in this lab because i was curious on how far I could push the laptop I was using. The ideas within this lab are important to knowing how processors interact with the rest of the computer and how CPU utilization works. This connects to my personal experience of having monitoring windows but not completely understanding how they work.I would agree with the lab that we did because it is very useful information and can be used as a benchmark. I would recommend this for many similar reasons as the previous sentence along with one more of it being fun and interesting. It can help the user understand their computer more.
