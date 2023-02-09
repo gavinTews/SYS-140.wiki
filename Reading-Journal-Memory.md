@@ -1,5 +1,5 @@
 **Overview:**
 The Homework taught us how memory worked within a computer as well as VRAM. It also taught us about volatile memory and ECC modules. VRAM is virtual memory that is housed within hard drives. Volatile memory is data that will be lost if the computer were to lose power. ECC modules are used to check errors.
 
-**Summary:**
+**Reflection:**
 I don't think I really felt much of an emotional reaction to the information that was gone over in this chapter. Memory does not intrigue me as much as other components within a computer and most of the information in this chapter was a review for me. If i had to choose an emotion or feeling i would say complacency. The topics listed within this chapter are important to knowing how computers function as well as how to preserve data incase of power outages. During this chapter when going over volatile memory it reminded me of when I was working on my homework and my computer crashed and I lost all of the data. I would say I agree with the text because it is useful information and seems to be unbiased. I would recommend this chapter to people if they have never learned about memory as it seems like a quick way to learn basic information about it.
