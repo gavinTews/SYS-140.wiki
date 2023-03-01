@@ -1,0 +1,6 @@
+**Overview-** Throughout this lab we learned a little bit about some of the System administration tools within the SysInternals tools distributed by Microsoft.The tools we focused on within this lab were: PsInfo, PsList, Disk Utility, and hex2dec. We were then asked to research some tools on our own and I picked NTFSInfo and SigCheck. Al of the tools we tested were run through the windows command prompt. A picture is included below as to what it looks like.
+
+![image](https://user-images.githubusercontent.com/122932058/222216263-57fe7b48-3f3d-4a34-8ce7-b0767dfc0ea4.png)
+
+
+**Reflection-** I had a feeling of wonder while working on this lab. This is because I always knew that these tools existed but was had never really tried to use them or learn them. The tools listed within this lab are important for a variety of uses when administrating a system. As said prior I knew that these existed and saw a few people use them while working back at home but besides the I do not have any other experiences with these tools. I agree with he information in this lab as it is unbiased and was easy to understand. I would recommend this lab for similar reasons listed before such as it being easy to understand and the information containing very useful information for administrating a system.
