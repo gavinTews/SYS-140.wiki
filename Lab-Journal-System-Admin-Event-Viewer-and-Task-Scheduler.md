@@ -1,0 +1,3 @@
+1.Task Scheduler may be used maliciously to copy data at a certain time from a specific source or to schedule to run a virus at a certain time in the future.
+
+2. It would be useful to see which security issues where spotted by the operating system within the specific time you were looking for. This could show how the system was breached and how you may be able to better protect from it in the future.
