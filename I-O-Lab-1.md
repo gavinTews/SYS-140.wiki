@@ -1,0 +1,7 @@
+**Overview-** Within this lab we learned to use different tools to monitor different information within a computer. The main programs that we used within the lab were Device Manager and Performance Monitor. Device Manager allows you to view and edit information about each device connected to the computer. Performance Monitor allows you to view the performance of different aspects of the computer and create graphs based on the information. See picture included below. 
+
+
+![image](https://user-images.githubusercontent.com/122932058/226793957-a18883de-ff59-458e-9e1e-02de4a7e0269.png)
+
+
+**Reflection-** I did not have much of an emotional response while completing this lab. the information within the lab was important as it allows the person completing the lab to better be able to monitor and administrate computers that they need to work on. This lab reminds me of a time in the past where my computer was having some issues and I used the performance monitor to try and figure out what was causing the issues. i agree with the information within the lab as it was very easy to understand and was non biased.  I would recommend this lab to anyone that would like to better learn who their computer/s run and how to view that information.
