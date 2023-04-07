@@ -1,0 +1,5 @@
+**Overview-** During this lab we updated Linux and installed git as well as set it up. We also installed build essential and configured all of it. I'm not sure what else to add as this was a simple lab that just required running a few commands. Below is the output that we got at the end of this lab.
+
+![image](https://user-images.githubusercontent.com/122932058/230664680-692d4afc-a317-4b28-94fc-0e0f17e152c0.png)
+
+**Reflection-** I did not have much of an emotional response as it was just updating applications and configuring them to work. The ideas within this lab are important because it allows applications to be updated to allow them to run better and to patch possible security flaws. This reminds me of last semester when i was using my mac book to install svelte for my web programming class. I agree with the information as it was non biased and easy to understand. I would recommend this to anyone who uses linux or mac and needs to learn how to update applications.
